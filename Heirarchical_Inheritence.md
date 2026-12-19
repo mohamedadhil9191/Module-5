@@ -94,5 +94,6 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 
 ## Sample Output
 <img width="846" height="445" alt="image" src="https://github.com/user-attachments/assets/36b88557-18f9-4de2-8829-20b26b573a8a" />
+
 # Result
 Thus the program that uses Hierarchical Inheritance to input and display Employee and Patient details hase been executed successfully.
