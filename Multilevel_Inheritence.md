@@ -55,5 +55,5 @@ To write a Python program that uses multilevel inheritance to get and display a 
 ## Sample Output
 <img width="732" height="175" alt="image" src="https://github.com/user-attachments/assets/8f019eb6-1911-4196-a396-992eefb49ea2" />
 
-#Result
+## Result
 Thus the program that uses multilevel inheritance to get and display a person’s name, age, and location executed successfully.
